@@ -3,4 +3,6 @@
 ***
 ## stateior Wiki
 
-See [installation](Install) instructions.
+See [Install](Install) for installation.
+
+See [Instructions for developers](Instructions-for-developers) for how to clone the repository in your local environment.
