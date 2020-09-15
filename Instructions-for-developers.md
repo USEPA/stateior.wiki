@@ -1,6 +1,6 @@
 We recommend to develop the stateior package in [RStudio](https://rstudio.com/products/rstudio/).
 
-Upon completion of [installing](https://github.com/USEPA/stateio/wiki/Install) the stateior package and its dependencies, clone the stateior repository to your local environment following these steps:
+After [installing](https://github.com/USEPA/stateio/wiki/Install) the stateior package and its dependencies, clone the stateior repository to your local environment following these steps:
 
 1. In the [repository](https://github.com/USEPA/stateio), navigate to the Code tab.
 
