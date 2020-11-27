@@ -13,6 +13,7 @@ Install master directly from github using devtools. From the R console, run:
 For use for reporting results:
 Install a release directly from github using devtools. From the R console, run:
 > devtools::install_github("USEPA/stateior@v0.1")
+
 where you can replace 'v0.1' with the version you wish to use under [Releases](https://github.com/USEPA/stateior/releases).
 
 This should install all the necessary dependencies for you.
