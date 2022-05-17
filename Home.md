@@ -2,7 +2,7 @@
 
 * Understand [model approach](Model-Approach) and built-in [data and metadata](Data-Storage).
 
-* Find information on how to [contribute to useeior](Contribution-Guidelines).
+* Find information on how to [contribute to stateior](Contribution-Guidelines).
 
 * See [People](People) for a list of creators and maintainers of the project.
 
