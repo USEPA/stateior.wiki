@@ -1,6 +1,6 @@
 * Learn how to [install](Install) stateior as a user or [clone the repository](Instructions-for-developers) as a developer.
 
-* Understand [model approach](Model-Approach) and built-in [data and metadata](Data-Storage).
+* Understand [model approach](Model-Approach) and [data and metadata](Data-Storage).
 
 * Find information on how to [contribute to stateior](Contribution-Guidelines).
 
