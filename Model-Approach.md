@@ -9,7 +9,7 @@ The following table lists the 4 steps needed to generate two-region IO tables. E
 | 3    | State Use Model Data | State Use table, Domestic Use table, and Industry Output | [StateUseModel.R](https://github.com/USEPA/stateior/blob/master/data-raw/StateUseModel.R) | [save-state-use-model-data.yaml](https://github.com/USEPA/stateior/blob/master/.github/workflows/save-state-use-model-data.yaml) |
 | 4    | Two-Region Model Data | Two-Region Make, Use, Domestic Use, and Domestic Use with trade tables, Industry and Commodity Output, Value Added | [TwoRegionModel.R](https://github.com/USEPA/stateior/blob/master/data-raw/TwoRegionModel.R) | [save-two-region-model-data.yaml](https://github.com/USEPA/stateior/blob/master/.github/workflows/save-two-region-model-data.yaml) |
 
-<sup>1</sup> The BEA employment data is generated and saved by executing the [BEAData_wAPI.R](https://github.com/USEPA/stateior/blob/master/data-raw/BEAData_wAPI.R) script instead of running the workflow to avoid HTTP Error 429.
+<sup>1</sup> The BEA employment data is generated and saved by executing [BEAData_wAPI.R](https://github.com/USEPA/stateior/blob/master/data-raw/BEAData_wAPI.R) instead of running the GH-Actions-based workflow due to requirement of a personal BEA API key.
 
 <sup>2</sup> BEA data includes State Employment Compensation, GOS, GVA, PCE, Tax, Government Consumption and Investment.
 
