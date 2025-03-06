@@ -3,8 +3,9 @@ The following releases are planned for `stateior`. Each release will publish dat
 | Package Version | Year Coverage | Additional Feature |
 | :-------------: | :-----------: | ------------------ |
 | 0.1.0           | 2012-2017     |                    |
-| 0.2.0           | 2012-2020*     |                    |
-| 0.3.0           | 2012-2020*     | Disaggregate Utilities (22) into detail level sectors: Electricity (221100), Natural Gas (221200), Drinking water and wastewater treatment (221300) |
+| 0.2.0           | 2012-2020*    |                    |
+| 0.3.0           | 2012-2020     | Disaggregate Utilities (22) into detail level sectors: Electricity (221100), Natural Gas (221200), Drinking water and wastewater treatment (221300) |
+| 0.4.0           | 2012-2023     | 2017 Schema        |
 
 * Availability of 2020 models for this release depends upon:
 1. Using projected FAF data for 2020 from FAF v5.3.
